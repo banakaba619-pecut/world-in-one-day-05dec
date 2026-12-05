@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The World in One Day — Saturday 5 December 2026</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1024px;height:1024px}
+body{font-family:Arial,Helvetica,sans-serif;background:#F5EFE0;color:#1A1A1A;overflow:hidden}
+.page{width:1024px;height:1024px;background:#F5EFE0;display:flex;flex-direction:column}
+/* ---- masthead ---- */
+.mast{height:36px;background:#12263F;display:flex;align-items:center;justify-content:space-between;padding:0 14px;flex:none}
+.t1{font-weight:700;font-size:22px;letter-spacing:2px;color:#D9A441}
+.t2{text-align:right;color:#F5EFE0;line-height:1.3}
+.t2 .a{font-weight:700;font-size:16px;display:block}
+.t2 .b{font-size:10px;letter-spacing:1px}
+.dateline{background:#12263F;padding:2px 14px 3px;flex:none}
+.dateline h1{font-family:Georgia,'Times New Roman',serif;font-size:52px;line-height:1;color:#F5EFE0;font-weight:700;white-space:nowrap}
+.subhead{color:#D9A441;font-weight:700;font-size:14px;letter-spacing:.6px;margin-top:2px;white-space:nowrap;overflow:hidden}
+.nums{background:#12263F;border-top:3px solid #D9A441;border-bottom:3px solid #D9A441;display:flex;padding:2px 12px 0;flex:none;height:52px;align-items:stretch}
+.nums .cell{flex:1;text-align:center;padding:1px 2px;border-left:1px solid rgba(217,164,65,.45)}
+.nums .cell:first-child{border-left:none}
+.nums b{display:block;font-size:24px;line-height:1.05;color:#D9A441}
+.nums span{font-size:8px;letter-spacing:.5px;color:#F5EFE0;text-transform:uppercase;white-space:nowrap}
+/* ---- cards ---- */
+.heroes{display:flex;gap:8px;padding:5px 12px 0;flex:none;height:193px}
+.grid{display:flex;flex-wrap:wrap;gap:6px 5px;padding:2px 12px 0;flex:none;height:334px;align-content:flex-start}
+.card{background:#fff;border:1px solid #999;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.card.hero{flex:1;min-width:0}
+.card.small{width:196px;flex:none}
+.imgwrap{position:relative;flex:none;overflow:hidden}
+.hero .imgwrap{height:84px}
+.small .imgwrap{height:62px}
+.imgwrap svg{width:100%;height:100%;display:block}
+.badge{position:absolute;top:4px;left:4px;width:18px;height:18px;border-radius:50%;background:#C8102E;color:#fff;font-weight:700;font-size:11px;line-height:18px;text-align:center}
+.chip{position:absolute;top:4px;right:4px;background:#C8102E;color:#fff;font-weight:700;font-size:10px;padding:2px 5px;white-space:nowrap}
+.datecap{position:absolute;bottom:4px;left:4px;background:#12263F;color:#F5EFE0;font-weight:700;font-size:8px;padding:1px 4px;letter-spacing:.5px}
+.body{padding:3px 8px 4px;display:flex;flex-direction:column;flex:1;min-height:0}
+.kicker{font-size:9px;font-weight:700;letter-spacing:.5px;color:#C8102E;text-transform:uppercase}
+.card h2{font-size:16px;font-weight:700;line-height:1.08}
+.summary{font-size:10px;line-height:1.18;color:#1A1A1A}
+.hero .summary{font-size:10.5px;line-height:1.2}
+.wim{font-size:9.5px;font-style:italic;color:#14594C;line-height:1.15}
+.meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:4px}
+.src{font-size:8.5px;color:#5B6770;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{flex:none;width:64px;text-align:center;color:#fff;font-weight:700;font-size:8px;padding:2px 0;letter-spacing:.3px}
+.pill.OFFICIAL{background:#1E7D32}.pill.CONFIRMED{background:#1565C0}.pill.REPORTED{background:#E65100}
+.pill.CLAIM{background:#B71C1C}.pill.SCHEDULED{background:#5B6770}
+/* ---- ALSO ---- */
+.alsohead{background:#12263F;color:#F5EFE0;font-size:11px;font-weight:700;letter-spacing:1px;padding:2px 12px;margin-top:2px;border-bottom:3px solid #D9A441;flex:none;height:22px;line-height:18px}
+.alsowrap{background:#12263F;display:flex;gap:10px;padding:3px 12px 2px;flex:none;height:145px}
+.acol{flex:1;display:flex;flex-direction:column}
+.arow{height:14px;display:flex;align-items:center;gap:5px;border-bottom:1px solid rgba(245,239,224,.25);flex:none}
+.anum{color:#D9A441;font-weight:700;font-size:10px;width:14px;text-align:right;flex:none}
+.ahead{color:#F5EFE0;font-size:9.5px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ahead em{color:#A9B7C2;font-style:italic}
+.arow .pill{margin-left:auto}
+/* ---- timeline ---- */
+.tl{display:flex;margin:3px 12px 0;border-top:2px solid #C8102E;border-bottom:2px solid #C8102E;padding:2px 0;flex:none;height:23px}
+.tl div{flex:1;text-align:center;font-size:8.5px;white-space:nowrap;overflow:hidden}
+.tl b{background:#C8102E;color:#fff;padding:0 3px;font-weight:700}
+/* ---- bottom ---- */
+.bottom{display:flex;gap:10px;padding:0 12px;flex:none;height:108px;margin-top:2px}
+.mapcol{width:400px;flex:none}
+.maphead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:1px}
+.maphead .mh{font-weight:700;font-size:10px;color:#12263F}
+.maphead .ms{font-size:8px;white-space:nowrap}
+.mapbox{border:1px solid #999;background:#C4DEE4;height:94px}
+.mapbox svg{width:100%;height:100%;display:block}
+.dc{flex:1;border:1px solid #D98888;background:#F9E2E2;padding:4px 8px;min-width:0}
+.dc h3{font-size:10px;letter-spacing:.5px;color:#8B1A1A}
+.dc p{font-size:9px;line-height:1.5;color:#1A1A1A}
+.dc .fn{font-size:8.5px;line-height:1.35;color:#5B6770;margin-top:2px}
+/* ---- footer ---- */
+.foot{margin-top:3px;background:#12263F;color:#F5EFE0;font-size:8px;line-height:1.4;padding:2px 12px 2px;flex:none}
+.foot .fpill{color:#fff;font-weight:700;padding:0 4px;letter-spacing:.5px;white-space:nowrap}
+</style></head>
+<body><div class="page">
+<div class="mast"><div class="t1">THE WORLD IN ONE DAY</div>
+<div class="t2"><span class="a">32 STORIES</span><span class="b">6 CONTINENTS &middot; ALL DATED 5 DEC &middot; TIMES UTC</span></div></div>
+<div class="dateline"><h1>Saturday 5 December 2026</h1>
+<div class="subhead">Gambia votes, 1,15M decide &middot; 1,251 rescued at Reko Diq &middot; Kyiv&ndash;Kaniv hit, 148 &middot; Bitcoin $41,399 &middot; Fujian 26 dead &middot; Doha 6,750 expected</div></div>
+<div class="nums">
+<div class="cell"><b>1,15M</b><span>Voters in Gambia</span></div>
+<div class="cell"><b>1.251</b><span>Rescued at Reko Diq</span></div>
+<div class="cell"><b>148</b><span>Munitions at Kyiv&ndash;Kaniv</span></div>
+<div class="cell"><b>$41.399</b><span>Bitcoin on Saturday</span></div>
+<div class="cell"><b>6.750</b><span>Expected at Doha Forum</span></div>
+<div class="cell"><b>65 yrs</b><span>Since last U.S. execution</span></div>
+<div class="cell"><b>26</b><span>Dead in Fujian tunnel fire</span></div>
+</div>
+<div class="heroes">
+<!-- HERO 1 -->
+<div class="card hero"><div class="imgwrap"><svg viewBox="0 0 322 84" preserveAspectRatio="xMidYMid slice"><rect width="322" height="84" fill="#F2C14E"/><rect y="52" width="322" height="32" fill="#2E7D32"/><rect y="52" width="322" height="6" fill="#1B5E20"/><circle cx="272" cy="20" r="14" fill="#FFF3D6"/><rect x="118" y="26" width="86" height="46" fill="#12263F"/><rect x="118" y="26" width="86" height="10" fill="#C8102E"/><rect x="152" y="30" width="18" height="4" fill="#F5EFE0"/><circle cx="72" cy="34" r="16" fill="#F5EFE0" stroke="#12263F" stroke-width="3"/><circle cx="72" cy="34" r="6" fill="#C8102E"/><rect x="30" y="66" width="60" height="6" fill="#1B5E20"/><rect x="232" y="66" width="60" height="6" fill="#1B5E20"/></svg><span class="badge">1</span><span class="chip">1,15M</span><span class="datecap">5 DEC 2026</span></div>
+<div class="body"><div class="kicker">Africa &mdash; Gambia</div><h2>GAMBIA VOTES: 1.15M DECIDE</h2>
+<div class="summary">1,146,474 voters choose among 7 candidates as President Barrow seeks a third term. Gambia still votes with marbles, as it has since 1965. Polls open 08:00&ndash;17:00 GMT.</div>
+<div class="wim">Barrow seeks a third term in Africa&rsquo;s marble vote.</div>
+<div class="meta"><span class="src">Reuters &middot; AP</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- HERO 2 -->
+<div class="card hero"><div class="imgwrap"><svg viewBox="0 0 322 84" preserveAspectRatio="xMidYMid slice"><rect width="322" height="84" fill="#F7D9A0"/><polygon points="0,84 70,28 140,84" fill="#C98A3D"/><polygon points="90,84 180,12 270,84" fill="#A8661F"/><polygon points="200,84 280,34 322,84" fill="#C98A3D"/><rect y="66" width="322" height="18" fill="#8D5A1E"/><g><rect x="120" y="52" width="70" height="16" rx="3" fill="#12263F"/><rect x="128" y="40" width="34" height="12" fill="#F5EFE0"/><circle cx="132" cy="64" r="5" fill="#1A1A1A"/><circle cx="178" cy="64" r="5" fill="#1A1A1A"/></g><circle cx="292" cy="16" r="11" fill="#FFF3D6"/></svg><span class="badge">2</span><span class="chip">1.251</span><span class="datecap">5 DEC 2026</span></div>
+<div class="body"><div class="kicker">South Asia &mdash; Pakistan</div><h2>REKO DIQ: 1,251 RESCUED</h2>
+<div class="summary">Gunmen attacked Barrick&rsquo;s Reko Diq mine camp in Balochistan; 1,251 people were rescued, 5 killed and about 24 hostages still held, including 3 foreigners.</div>
+<div class="wim">Hostages still held at a $9bn copper-gold mine.</div>
+<div class="meta"><span class="src">AP &middot; Barrick</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- HERO 3 -->
+<div class="card hero"><div class="imgwrap"><svg viewBox="0 0 322 84" preserveAspectRatio="xMidYMid slice"><rect width="322" height="84" fill="#9DB8C4"/><rect y="58" width="322" height="26" fill="#2E6E9E"/><polygon points="0,0 322,0 322,30 0,44" fill="#5B6770"/><rect x="0" y="30" width="322" height="28" fill="#7A7A7A"/><g fill="#5C5C5C"><rect x="30" y="30" width="14" height="28"/><rect x="90" y="30" width="14" height="28"/><rect x="150" y="30" width="14" height="28"/><rect x="210" y="30" width="14" height="28"/><rect x="270" y="30" width="14" height="28"/></g><path d="M20 58 Q80 50 150 58 T300 58 L322 58 L322 84 L0 84 L0 58 Z" fill="#3E8CC4"/><g><circle cx="250" cy="14" r="10" fill="#E65100"/><path d="M250 2 L254 10 L262 10 L256 15 L258 23 L250 18 L242 23 L244 15 L238 10 L246 10 Z" fill="#FFD54F"/></g><path d="M60 12 L120 22 L180 16" stroke="#F5EFE0" stroke-width="2" fill="none"/></svg><span class="badge">3</span><span class="chip">148</span><span class="datecap">5 DEC 2026</span></div>
+<div class="body"><div class="kicker">Europe &mdash; Ukraine</div><h2>KYIV + KANIV: DAM TARGETED</h2>
+<div class="summary">Russia fired 148 munitions overnight; 12 were killed across Ukraine. A ballistic missile hit Kyiv and Kaniv, where the Dnipro dam was targeted. Traffic over the dam was halted.</div>
+<div class="wim">Russia targets a Dnipro dam as winter bites.</div>
+<div class="meta"><span class="src">Reuters</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+</div>
+<div class="grid">
+<!-- 4 BITCOIN -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#12263F"/><rect x="18" y="14" width="16" height="34" fill="#C8102E"/><rect x="42" y="22" width="16" height="26" fill="#C8102E"/><rect x="66" y="30" width="16" height="18" fill="#C8102E"/><rect x="90" y="38" width="16" height="10" fill="#C8102E"/><circle cx="158" cy="28" r="20" fill="#D9A441"/><circle cx="158" cy="28" r="14" fill="none" stroke="#8A6414" stroke-width="2"/><path d="M20 10 L60 22 L100 34 L140 44" stroke="#F5EFE0" stroke-width="2" fill="none"/></svg><span class="badge">4</span><span class="chip">$41.399</span></div>
+<div class="body"><div class="kicker">Global &mdash; Markets</div><h2>BITCOIN CRASHES TO $41,399</h2>
+<div class="summary">Bitcoin fell 13.8% to $41,399.77, its lowest since Jan 2024.</div>
+<div class="meta"><span class="src">Reuters</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 5 FUJIAN -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#2B2B2B"/><path d="M28 62 L28 26 Q98 2 168 26 L168 62 Z" fill="#1A1A1A"/><path d="M48 62 L48 32 Q98 14 148 32 L148 62 Z" fill="#3D3D3D"/><g><rect x="70" y="38" width="56" height="16" rx="3" fill="#F5EFE0"/><rect x="76" y="41" width="10" height="6" fill="#12263F"/><rect x="90" y="41" width="10" height="6" fill="#12263F"/><rect x="104" y="41" width="10" height="6" fill="#12263F"/><circle cx="80" cy="55" r="4" fill="#1A1A1A"/><circle cx="116" cy="55" r="4" fill="#1A1A1A"/></g><path d="M150 44 Q158 30 150 22 Q142 30 150 44 Z" fill="#E65100"/><path d="M160 46 Q166 36 160 28 Q155 36 160 46 Z" fill="#FFD54F"/></svg><span class="badge">5</span><span class="chip">26</span></div>
+<div class="body"><div class="kicker">East Asia &mdash; China</div><h2>FUJIAN TUNNEL FIRE: 26 DEAD</h2>
+<div class="summary">Truck fire in Jikeng Tunnel killed 26 bus passengers Saturday.</div>
+<div class="meta"><span class="src">Xinhua</span><span class="pill OFFICIAL">OFFICIAL</span></div></div></div>
+<!-- 6 RIYADH -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#0F2A44"/><circle cx="170" cy="12" r="7" fill="#FFF3D6"/><g fill="#12263F"><rect x="10" y="30" width="18" height="32"/><rect x="34" y="22" width="16" height="40"/><rect x="56" y="34" width="20" height="28"/><rect x="82" y="26" width="14" height="36"/></g><g fill="#D9A441"><rect x="14" y="34" width="4" height="4"/><rect x="38" y="26" width="4" height="4"/><rect x="60" y="38" width="4" height="4"/><rect x="86" y="30" width="4" height="4"/></g><path d="M120 50 L160 14" stroke="#F5EFE0" stroke-width="2"/><circle cx="160" cy="14" r="9" fill="#E65100"/><path d="M160 3 L163 11 L171 11 L165 16 L167 24 L160 19 L153 24 L155 16 L149 11 L157 11 Z" fill="#FFD54F"/></svg><span class="badge">6</span><span class="chip">1 MISSILE</span></div>
+<div class="body"><div class="kicker">Middle East &mdash; Saudi Arabia</div><h2>HOUTHI MISSILE AT RIYADH</h2>
+<div class="summary">Coalition intercepted a Houthi missile and drone headed for Riyadh.</div>
+<div class="meta"><span class="src">AFP</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 7 BEIRUT -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#E8DCC3"/><rect y="44" width="196" height="18" fill="#7A9B6D"/><g fill="#12263F"><circle cx="40" cy="34" r="9"/><circle cx="80" cy="30" r="9"/><circle cx="120" cy="34" r="9"/><circle cx="160" cy="30" r="9"/></g><g fill="#12263F"><rect x="32" y="42" width="16" height="14"/><rect x="72" y="38" width="16" height="18"/><rect x="112" y="42" width="16" height="14"/><rect x="152" y="38" width="16" height="18"/></g><rect x="76" y="8" width="3" height="26" fill="#5B6770"/><polygon points="79,8 98,13 79,18" fill="#C8102E"/><rect x="140" y="8" width="3" height="26" fill="#5B6770"/><polygon points="143,8 162,13 143,18" fill="#14594C"/></svg><span class="badge">7</span><span class="chip">13 HELD</span></div>
+<div class="body"><div class="kicker">Middle East &mdash; Lebanon</div><h2>QASSEM VOWS MORE PROTESTS</h2>
+<div class="summary">Qassem vowed more protests after four days of unrest; 13 arrested.</div>
+<div class="meta"><span class="src">Reuters</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 8 SOMALIA -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#F2E3B6"/><rect y="48" width="196" height="14" fill="#8D5A1E"/><polygon points="28,48 168,48 158,16 38,16" fill="#F5EFE0"/><rect x="38" y="16" width="120" height="5" fill="#C8102E"/><g fill="#12263F"><rect x="48" y="24" width="8" height="24"/><rect x="72" y="24" width="8" height="24"/><rect x="96" y="24" width="8" height="24"/><rect x="120" y="24" width="8" height="24"/><rect x="144" y="24" width="8" height="24"/></g><g><rect x="160" y="30" width="18" height="12" rx="2" fill="#fff" stroke="#12263F" stroke-width="2"/><path d="M178 33 q8 3 0 8" fill="none" stroke="#12263F" stroke-width="2"/><path d="M162 28 q4 -6 8 -2 q-2 4 -8 2" fill="#C8102E"/></g></svg><span class="badge">8</span><span class="chip">0 VOTES</span></div>
+<div class="body"><div class="kicker">Africa &mdash; Somalia</div><h2>SOMALIA PARLIAMENT CHAOS</h2>
+<div class="summary">Minister doused with hot tea as parliament dissolved into chaos; no vote.</div>
+<div class="meta"><span class="src">QNC News</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 9 WALTZ -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#D9E4EA"/><rect x="0" y="0" width="98" height="62" fill="#B22234"/><g fill="#fff"><rect x="0" y="6" width="98" height="5"/><rect x="0" y="17" width="98" height="5"/><rect x="0" y="28" width="98" height="5"/><rect x="0" y="39" width="98" height="5"/><rect x="0" y="50" width="98" height="5"/></g><rect x="0" y="0" width="42" height="28" fill="#12263F"/><g fill="#fff"><circle cx="10" cy="8" r="2"/><circle cx="22" cy="8" r="2"/><circle cx="34" cy="8" r="2"/><circle cx="16" cy="16" r="2"/><circle cx="28" cy="16" r="2"/></g><rect x="120" y="34" width="56" height="28" fill="#5B3A1E"/><rect x="120" y="34" width="56" height="6" fill="#3D2812"/><rect x="146" y="14" width="3" height="22" fill="#1A1A1A"/><ellipse cx="147" cy="12" rx="8" ry="5" fill="#1A1A1A"/></svg><span class="badge">9</span><span class="chip">1 JAN 2027</span></div>
+<div class="body"><div class="kicker">North America &mdash; USA</div><h2>WALTZ NAMED PRESS SECRETARY</h2>
+<div class="summary">Trump named Mike Waltz press secretary, starting 1 January 2027.</div>
+<div class="meta"><span class="src">AP</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 10 FORT HOOD -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#E8DCC3"/><rect y="46" width="196" height="16" fill="#7A9B6D"/><rect x="20" y="24" width="90" height="22" fill="#8D8D8D"/><polygon points="20,24 65,10 110,24" fill="#5B6770"/><rect x="58" y="32" width="14" height="14" fill="#12263F"/><rect x="130" y="10" width="3" height="38" fill="#5B6770"/><rect x="133" y="10" width="22" height="13" fill="#B22234"/><rect x="133" y="14" width="22" height="2" fill="#fff"/><rect x="133" y="18" width="22" height="2" fill="#fff"/><circle cx="172" cy="22" r="12" fill="#F5EFE0" stroke="#12263F" stroke-width="2"/><path d="M172 22 L172 13 M172 22 L178 24" stroke="#12263F" stroke-width="2"/></svg><span class="badge">10</span><span class="chip">65 YRS</span></div>
+<div class="body"><div class="kicker">North America &mdash; USA</div><h2>FORT HOOD EXECUTION</h2>
+<div class="summary">Execution set for 13:00 CT by firing squad &mdash; first in 65 years.</div>
+<div class="meta"><span class="src">AP &middot; Reuters</span><span class="pill SCHEDULED">SCHEDULED</span></div></div></div>
+<!-- 11 GOLF -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#4CAF50"/><ellipse cx="98" cy="46" rx="80" ry="12" fill="#66BB6A"/><ellipse cx="60" cy="52" rx="26" ry="6" fill="#F2E3B6"/><rect x="140" y="12" width="3" height="32" fill="#F5EFE0"/><polygon points="143,12 162,18 143,24" fill="#C8102E"/><circle cx="98" cy="44" r="5" fill="#fff" stroke="#999"/><circle cx="141" cy="44" r="4" fill="#1A1A1A"/></svg><span class="badge">11</span><span class="chip">&minus;13</span></div>
+<div class="body"><div class="kicker">Oceania &mdash; Australia</div><h2>NIEMANN &minus;13, LEADS BY 4</h2>
+<div class="summary">Niemann shot 66 to lead the Australian Open at &minus;13, four clear.</div>
+<div class="meta"><span class="src">AP</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 12 FOOTBALL -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#2E7D32"/><g><rect x="0" y="0" width="28" height="62" fill="#388E3C"/><rect x="56" y="0" width="28" height="62" fill="#388E3C"/><rect x="112" y="0" width="28" height="62" fill="#388E3C"/><rect x="168" y="0" width="28" height="62" fill="#388E3C"/></g><circle cx="98" cy="31" r="14" fill="none" stroke="#F5EFE0" stroke-width="2"/><path d="M98 0 L98 62" stroke="#F5EFE0" stroke-width="2"/><rect x="6" y="18" width="10" height="26" fill="none" stroke="#F5EFE0" stroke-width="2"/><circle cx="150" cy="40" r="8" fill="#fff" stroke="#1A1A1A"/><path d="M150 34 L154 38 L150 42 L146 38 Z" fill="#1A1A1A"/></svg><span class="badge">12</span><span class="chip">3&ndash;0</span></div>
+<div class="body"><div class="kicker">Europe &mdash; England</div><h2>CHELSEA 3&ndash;0 LIVERPOOL</h2>
+<div class="summary">Chelsea beat Liverpool 3&ndash;0; Caicedo 17&prime;, Emegha 82&prime;, Est&ecirc;v&atilde;o 87&prime;.</div>
+<div class="meta"><span class="src">Reuters</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+<!-- 13 MONET -->
+<div class="card small"><div class="imgwrap"><svg viewBox="0 0 196 62" preserveAspectRatio="xMidYMid slice"><rect width="196" height="62" fill="#7FB3A0"/><rect y="34" width="196" height="28" fill="#5E9B8A"/><ellipse cx="40" cy="46" rx="18" ry="6" fill="#2E7D32"/><ellipse cx="110" cy="50" rx="22" ry="6" fill="#2E7D32"/><ellipse cx="168" cy="44" rx="16" ry="5" fill="#2E7D32"/><g><circle cx="40" cy="42" r="5" fill="#F48FB1"/><circle cx="112" cy="46" r="5" fill="#F8BBD0"/><circle cx="166" cy="40" r="4" fill="#F48FB1"/></g><path d="M70 34 Q98 8 126 34" fill="none" stroke="#8D5A1E" stroke-width="5"/><path d="M70 34 Q98 8 126 34" fill="none" stroke="#C98A3D" stroke-width="2"/></svg><span class="badge">13</span><span class="chip">100 YRS</span></div>
+<div class="body"><div class="kicker">Europe &mdash; France</div><h2>MONET CENTENARY</h2>
+<div class="summary">100 years since Monet died at Giverny; museum opened specially Saturday.</div>
+<div class="meta"><span class="src">AP</span><span class="pill CONFIRMED">CONFIRMED</span></div></div></div>
+</div>
+<div class="alsohead">ALSO ON SATURDAY 5 DECEMBER &mdash; THE OTHER 19 STORIES</div>
+<div class="alsowrap">
+<div class="acol">
+<div class="arow"><span class="anum">14</span><span class="ahead">IRAN: F-16 DOWNED BY U.S. JET <em>Reuters</em></span><span class="pill CLAIM">CLAIM</span></div>
+<div class="arow"><span class="anum">16</span><span class="ahead">CONGO: 397 WOUNDED IN 2 MONTHS <em>ICRC</em></span><span class="pill REPORTED">REPORTED</span></div>
+<div class="arow"><span class="anum">18</span><span class="ahead">EISENKOT: UTJ KINGMAKER <em>WSJ</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">20</span><span class="ahead">IRACOUBO BURIAL OF 6 <em>RFI</em></span><span class="pill SCHEDULED">SCHEDULED</span></div>
+<div class="arow"><span class="anum">22</span><span class="ahead">MAN UTD PROTEST DELAYS KICK-OFF <em>AP</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">24</span><span class="ahead">M6.1 QUAKE IN EAST PACIFIC <em>USGS</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">26</span><span class="ahead">SPACEX NROL-132 <em>SpaceX</em></span><span class="pill SCHEDULED">SCHEDULED</span></div>
+<div class="arow"><span class="anum">28</span><span class="ahead">MI6 CHIEF WARNS ON AI <em>The Guardian</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">30</span><span class="ahead">ISF: 500 TROOPS IN 60 DAYS <em>Al Jazeera</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">32</span><span class="ahead">SYDNEY COOLS TO 27&deg;C <em>BOM</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+</div>
+<div class="acol">
+<div class="arow"><span class="anum">15</span><span class="ahead">GAZA: 22,000 TENTS FLOODED <em>Al Jazeera</em></span><span class="pill REPORTED">REPORTED</span></div>
+<div class="arow"><span class="anum">17</span><span class="ahead">PAPUA CALMS AS WAMENA REOPENS <em>ANTARA</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">19</span><span class="ahead">INDIA: 5-JUDGE BENCH ON POLL LAW <em>The Hindu</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">21</span><span class="ahead">GUANARE PILGRIMAGE <em>EFE</em></span><span class="pill SCHEDULED">SCHEDULED</span></div>
+<div class="arow"><span class="anum">23</span><span class="ahead">SPICEJET GROUNDS FLIGHTS 6 DAYS <em>SpiceJet</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">25</span><span class="ahead">PALACE BLOW 3&ndash;0 LEAD IN 3&ndash;3 DRAW <em>AP</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">27</span><span class="ahead">DOHA FORUM OPENS: 6,750 EXPECTED <em>QNA</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">29</span><span class="ahead">GUTERRES AT DOHA FORUM <em>Al Jazeera</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+<div class="arow"><span class="anum">31</span><span class="ahead">UKRAINE: BLACKOUTS ALL DAY <em>Ukrenergo</em></span><span class="pill CONFIRMED">CONFIRMED</span></div>
+</div>
+</div>
+<div class="tl">
+<div><b>05:49</b> M6.1 quake, East Pacific</div>
+<div><b>08:00</b> Gambia polls open</div>
+<div><b>13:05</b> Bitcoin hits $41,399</div>
+<div><b>17:00</b> Gambia polls close</div>
+<div><b>19:00</b> Hasan execution set</div>
+<div><b>19:48</b> SpaceX NROL-132 due</div>
+</div>
+<div class="bottom">
+<div class="mapcol">
+<div class="maphead"><span class="mh">WHERE IT HAPPENED</span><span class="ms">Pins 1&ndash;13 &middot; every story dated 5 December &middot; 4 GLOBAL</span></div>
+<div class="mapbox"><svg viewBox="0 54 720 246" preserveAspectRatio="xMidYMid meet">
+<rect x="0" y="0" width="720" height="340" fill="#BFD9DE"/>
+<g stroke="#fff" stroke-width="1" opacity="0.35"><path d="M60 0 V340 M120 0 V340 M180 0 V340 M240 0 V340 M300 0 V340 M360 0 V340 M420 0 V340 M480 0 V340 M540 0 V340 M600 0 V340 M660 0 V340"/><path d="M0 40 H720 M0 80 H720 M0 120 H720 M0 160 H720 M0 200 H720 M0 240 H720 M0 280 H720 M0 320 H720"/></g>
+<g fill="#7A9B6D" stroke="#5C7A52" stroke-width="1.5">
+<path d="M22,84 L70,50 L140,44 L190,50 L225,66 L238,84 L224,100 L206,112 L196,128 L180,146 L162,160 L146,170 L126,166 L104,148 L84,126 L56,106 L28,96 Z"/>
+<path d="M212,32 L252,26 L268,44 L252,66 L224,58 L212,44 Z"/>
+<path d="M196,176 L226,168 L256,182 L280,206 L276,238 L258,272 L240,296 L228,272 L214,232 L202,202 Z"/>
+<path d="M322,148 L352,132 L392,126 L424,136 L442,158 L438,192 L424,222 L404,246 L384,232 L366,200 L344,176 Z"/>
+<path d="M452,228 L462,244 L454,264 L446,246 Z"/>
+<path d="M338,78 L372,58 L408,52 L436,64 L428,84 L404,92 L388,104 L366,96 L348,88 Z"/>
+<path d="M334,66 L344,56 L350,72 L340,84 Z"/>
+<path d="M436,58 L520,40 L610,42 L676,56 L700,78 L668,102 L636,118 L612,142 L596,164 L566,178 L548,156 L520,146 L496,128 L470,108 L448,88 L436,72 Z"/>
+<path d="M500,142 L522,158 L508,188 L492,162 Z"/>
+<path d="M556,158 L578,176 L566,196 L550,176 Z"/>
+<path d="M668,84 L678,100 L670,116 L660,100 Z"/>
+<path d="M596,238 L656,232 L680,250 L656,272 L612,266 Z"/>
+<path d="M688,272 L698,292 L690,300 L684,282 Z"/>
+</g>
+<g stroke-linecap="round">
+<path d="M345,75 L359.7,87.3" stroke="#fff" stroke-width="3.5" fill="none"/><path d="M345,75 L359.7,87.3" stroke="#12263F" stroke-width="1.5" fill="none"/>
+<path d="M378,105 L363.1,92.8" stroke="#fff" stroke-width="3.5" fill="none"/><path d="M378,105 L363.1,92.8" stroke="#12263F" stroke-width="1.5" fill="none"/>
+<path d="M429,127.2 L431,127.2" stroke="#fff" stroke-width="3.5" fill="none"/><path d="M429,127.2 L431,127.2" stroke="#12263F" stroke-width="1.5" fill="none"/>
+<path d="M649.9,278 L649.9,289.8" stroke="#fff" stroke-width="3.5" fill="none"/><path d="M649.9,278 L649.9,289.8" stroke="#12263F" stroke-width="1.5" fill="none"/>
+</g>
+<g fill="#C8102E" stroke="#fff" stroke-width="2">
+<circle cx="326.8" cy="173.5" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="326.8" cy="173.5" r="17"/>
+<circle cx="489.4" cy="137.6" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="489.4" cy="137.6" r="17"/>
+<circle cx="421" cy="89.7" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="421" cy="89.7" r="17"/>
+<circle cx="115.2" cy="118.4" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="115.2" cy="118.4" r="17"/>
+<circle cx="600.4" cy="142.1" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="600.4" cy="142.1" r="17"/>
+<circle cx="453.4" cy="148" r="14.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="453.4" cy="148" r="13"/>
+<circle cx="429" cy="127.2" r="14.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="429" cy="127.2" r="13"/>
+<circle cx="450.6" cy="199.4" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="450.6" cy="199.4" r="17"/>
+<circle cx="205.9" cy="115.8" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="205.9" cy="115.8" r="17"/>
+<circle cx="164.4" cy="133.5" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="164.4" cy="133.5" r="17"/>
+<circle cx="649.9" cy="278" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="649.9" cy="278" r="17"/>
+<circle cx="345" cy="75" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="345" cy="75" r="17"/>
+<circle cx="378" cy="105" r="18.5" fill="#C8102E" opacity="0.25" stroke="none"/><circle cx="378" cy="105" r="17"/>
+</g>
+<g fill="#C8102E"><circle cx="359.7" cy="87.3" r="2.5"/><circle cx="363.1" cy="92.8" r="2.5"/><circle cx="431" cy="127.2" r="2.5"/><circle cx="649.9" cy="289.8" r="2.5"/></g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">
+<text x="326.8" y="179" font-size="16">1</text>
+<text x="489.4" y="143.1" font-size="16">2</text>
+<text x="421" y="95.2" font-size="16">3</text>
+<text x="115.2" y="123.9" font-size="16">4</text>
+<text x="600.4" y="147.6" font-size="16">5</text>
+<text x="453.4" y="152" font-size="12">6</text>
+<text x="429" y="131.2" font-size="12">7</text>
+<text x="450.6" y="204.9" font-size="16">8</text>
+<text x="205.9" y="121.3" font-size="16">9</text>
+<text x="164.4" y="138.5" font-size="14">10</text>
+<text x="649.9" y="283" font-size="14">11</text>
+<text x="345" y="80" font-size="14">12</text>
+<text x="378" y="110" font-size="14">13</text>
+</g>
+</svg></div>
+</div>
+<div class="dc"><h3>DATE CHECK &mdash; NOT 5 DECEMBER, LEFT OUT</h3>
+<p>Buffett died 1 Dec &middot; Bitcoin first fell below $50,000 on 4 Dec &middot; KOSPI &minus;5.0% on 4 Dec &middot; Bolton jailed 6 months on 4 Dec &middot; Kim returned from China 4 Dec &middot; Italy&rsquo;s 24h strike was 4 Dec &middot; US jobs &minus;6,000 was 4 Dec &middot; Kyiv&rsquo;s day of mourning was 4 Dec.</p>
+<p class="fn">* Hasan execution (19:00 UTC) and SpaceX NROL-132 (19:48 UTC) were scheduled after our 18:10 UTC news cut-off &mdash; see cards #10 and #26.</p>
+</div>
+</div>
+<div class="foot">
+<div>HOW SURE: <span class="fpill" style="background:#1E7D32">OFFICIAL</span> = an authority&rsquo;s word &middot; <span class="fpill" style="background:#1565C0">CONFIRMED</span> = 2+ outlets &middot; <span class="fpill" style="background:#E65100">REPORTED</span> = one outlet &middot; <span class="fpill" style="background:#B71C1C">CLAIM</span> = one side, unverified &middot; <span class="fpill" style="background:#5B6770">SCHEDULED</span> = due after our cut-off.</div>
+<div>Scenes are drawn illustrations, not photographs. Every story happened or was first reported on Sat 5 Dec 2026.</div>
+</div>
+</div></body></html>
