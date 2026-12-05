@@ -1,8 +1,8 @@
 # The World in One Day — Saturday 5 December 2026
 
-[![news-image-20261205](https://img.shields.io/badge/make.fun-news--image--20261205-blue)](https://make.fun/c/news-image-20261205/)
-[![Saturday 5 December 2026](https://img.shields.io/badge/date-Saturday%205%20December%202026-navy)](https://make.fun/c/news-image-20261205/)
-[![32 stories](https://img.shields.io/badge/stories-32%20stories%20%7C%206%20continents-gold)](https://make.fun/c/news-image-20261205/)
+[![news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/competitions/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/banakaba619-pecut/world-in-one-day-05dec/rank.svg)](https://make.fun/competitions/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/banakaba619-pecut/world-in-one-day-05dec/reward.svg)](https://make.fun/competitions/news-image-20261205)
 
 One image summing up the world's news of **Saturday 5 December 2026**:
 32 stories across 6 continents — Gambia votes (1,15M decide), 1,251 rescued
