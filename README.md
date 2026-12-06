@@ -5,14 +5,14 @@
 [![reward](https://make.fun/badge/news-image-20261205/banakaba619-pecut/world-in-one-day-05dec/reward.svg)](https://make.fun/competitions/news-image-20261205)
 
 One image summing up the world's news of **Saturday 5 December 2026**:
-32 stories across 6 continents — Gambia votes (1.15M decide), 1,251 rescued
+32 stories across 6 continents — Gambia votes, 1,251 rescued
 at Reko Diq, Kyiv–Kaniv dam targeted (148 munitions), Bitcoin at $41,399,
-Fujian tunnel fire (26 dead), Doha Forum (6,750), and 26 more.
+Fujian tunnel fire (26 dead), Doha Forum, and 26 more.
 
 ## Entry
 
-- **Image:** `entry.png` — 1024×1024 px, 309,889 bytes
-- **SHA-256:** `013a6e57df6257aa230aea80dcf307354c8ddea3fca79623dde272a37dd87743`
+- **Image:** `entry.png` — 1024×1024 px, 336,271 bytes
+- **SHA-256:** `2a8b1741b2577f81d924331a782bb44ee2b5ad4a5ed2b6fb86495d2f26e769ec`
 - **Program:** `main.ts` (Node 22, standard library only) copies `entry.png`
   to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
   Run locally with `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
@@ -27,8 +27,7 @@ Every story is dated 5 December 2026 (or first reported / toll updated that
 day) and named with its outlet on the page. Two stories developed after the
 18:10 UTC news cut-off — the Fort Hood execution (pronounced dead 13:17 CT /
 19:17 UTC) and the SpaceX NROL-132 launch (21:00 UTC) — and both are marked
-CONFIRMED; the DATE CHECK footnote notes that SpaceX launched after the
-cut-off. Stories from 4 December or earlier that a reader might mistake for
+CONFIRMED. Stories from 4 December or earlier that a reader might mistake for
 5 December news are listed in the DATE CHECK strip.
 
 ## License
