@@ -23,7 +23,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#F5EFE0;color:#1A1A1A;ove
 .nums span{font-size:8px;letter-spacing:.5px;color:#12263F;text-transform:uppercase;white-space:nowrap}
 /* ---- cards ---- */
 .heroes{display:flex;gap:8px;padding:5px 12px 0;flex:none;height:236px}
-.grid{display:flex;flex-wrap:wrap;gap:6px 5px;padding:5px 12px 0;flex:none;height:342px;align-content:flex-start}
+.grid{display:flex;flex-wrap:wrap;gap:6px 5px;padding:5px 12px 0;flex:none;height:318px;align-content:flex-start}
 .card{background:#fff;border:1px solid #999;position:relative;overflow:hidden;display:flex;flex-direction:column}
 .card.hero{flex:1;min-width:0}
 .card.small{width:196px;flex:none}
@@ -49,7 +49,7 @@ body{font-family:Arial,Helvetica,sans-serif;background:#F5EFE0;color:#1A1A1A;ove
 .pill.OFFICIAL{background:#1565C0}.pill.CONFIRMED{background:#1E7D32}.pill.REPORTED{background:#A1670F}
 .pill.CLAIM{background:#B71C1C}.pill.SCHEDULED{background:#5B6770}
 /* ---- map + ALSO side by side ---- */
-.midzone{display:flex;gap:10px;padding:6px 12px 0;flex:none;height:192px}
+.midzone{display:flex;gap:10px;padding:4px 12px 0;flex:none;height:192px}
 .mapcol{width:500px;flex:none;background:#12263F;border:2px solid #12263F;display:flex;flex-direction:column;order:1}
 .maphead{display:flex;justify-content:space-between;align-items:center;gap:8px;height:16px;flex:none;padding:2px 6px 1px}
 .maphead .mh{font-weight:700;font-size:10px;color:#F5EFE0}
@@ -66,15 +66,25 @@ body{font-family:Arial,Helvetica,sans-serif;background:#F5EFE0;color:#1A1A1A;ove
 .ahead{color:#F5EFE0;font-size:9.5px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ahead em{color:#A9B7C2;font-style:italic}
 /* ---- timeline ---- */
-.tl{display:flex;margin:2px 0 0;border-top:2px solid #C8102E;border-bottom:2px solid #C8102E;padding:2px 12px;flex:none;height:23px}
-.tl div{flex:1;text-align:center;font-size:8.5px;white-space:nowrap;overflow:hidden}
-.tl b{background:#C8102E;color:#fff;padding:0 3px;font-weight:700}
+.tl{display:flex;align-items:stretch;margin:2px 0 0;padding:0 12px;flex:none;height:46px}
+.tllabel{flex:none;width:78px;align-self:center;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:11px;line-height:1.25;color:#C8102E;letter-spacing:.5px}
+.tltrack{flex:1;position:relative;display:flex;min-width:0}
+.tlaxis{position:absolute;left:2px;right:2px;top:50%;height:2px;margin-top:-1px;background:#12263F}
+.tlaxis::before,.tlaxis::after{content:"";position:absolute;top:-4px;width:2px;height:10px;background:#12263F}
+.tlaxis::before{left:0}
+.tlaxis::after{right:0}
+.tlitem{flex:1;position:relative;min-width:0}
+.tldot{position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-6.5px 0 0 -6.5px;border-radius:50%;border:2px solid #F5EFE0}
+.tllab{position:absolute;left:50%;transform:translateX(-50%);font-size:10px;line-height:12px;white-space:nowrap;color:#1A1A1A}
+.tllab b{color:#12263F;font-weight:700}
+.tllab.up{bottom:calc(50% + 9px)}
+.tllab.dn{top:calc(50% + 9px)}
 /* ---- DATE CHECK strip (full width) ---- */
-.dcstrip{background:#12263F;color:#F5EFE0;padding:3px 12px;flex:none;margin-top:0;font-size:12px;line-height:15px}
+.dcstrip{background:#12263F;color:#F5EFE0;padding:3px 12px;flex:none;margin-top:6px;font-size:12px;line-height:15px}
 .dcstrip h3{font-size:12px;letter-spacing:.5px;color:#F5EFE0;display:inline}
 .dcstrip p{font-size:12px;line-height:15px;color:#F5EFE0;display:inline}
 /* ---- footer ---- */
-.foot{margin-top:1px;background:#12263F;color:#F5EFE0;font-size:8px;line-height:1.35;padding:1px 12px 25px;flex:none}
+.foot{margin-top:1px;background:#12263F;color:#F5EFE0;font-size:8px;line-height:1.35;padding:1px 12px 18px;flex:none}
 .foot .fpill{color:#fff;font-weight:700;padding:0 4px;letter-spacing:.5px;white-space:nowrap}
 </style></head>
 <body><div class="page">
@@ -91,12 +101,15 @@ body{font-family:Arial,Helvetica,sans-serif;background:#F5EFE0;color:#1A1A1A;ove
 <div class="cell"><b style="color:#1565C0">26<sup>5</sup></b><span>Dead in Fujian tunnel fire</span></div>
 </div>
 <div class="tl">
-<div><b>05:49</b> M6.1 quake, East Pacific</div>
-<div><b>08:00</b> Gambia polls open</div>
-<div><b style="background:#A1670F">13:05</b> Bitcoin hits $41,399</div>
-<div><b>17:00</b> Gambia polls close</div>
-<div><b style="background:#1E7D32">19:17</b> Hasan executed (pronounced dead)</div>
-<div><b>21:00</b> SpaceX NROL-132 lifts off</div>
+<div class="tllabel">THE DAY<br>IN UTC</div>
+<div class="tltrack"><div class="tlaxis"></div>
+<div class="tlitem"><span class="tldot" style="background:#C8102E"></span><span class="tllab up"><b>05:49</b> M6.1 quake, East Pacific</span></div>
+<div class="tlitem"><span class="tldot" style="background:#1E7D32"></span><span class="tllab dn"><b>08:00</b> Gambia polls open</span></div>
+<div class="tlitem"><span class="tldot" style="background:#A1670F"></span><span class="tllab up"><b>13:05</b> Bitcoin hits $41,399</span></div>
+<div class="tlitem"><span class="tldot" style="background:#1E7D32"></span><span class="tllab dn"><b>17:00</b> Gambia polls close</span></div>
+<div class="tlitem"><span class="tldot" style="background:#C8102E"></span><span class="tllab up"><b>19:17</b> Hasan executed (pronounced dead)</span></div>
+<div class="tlitem"><span class="tldot" style="background:#1565C0"></span><span class="tllab dn"><b>21:00</b> SpaceX NROL-132 lifts off</span></div>
+</div>
 </div>
 <div class="heroes">
 <!-- HERO 1 -->
