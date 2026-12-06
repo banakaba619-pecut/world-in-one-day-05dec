@@ -11,8 +11,8 @@ Fujian tunnel fire (26 dead), Doha Forum, and 26 more.
 
 ## Entry
 
-- **Image:** `entry.png` — 1024×1024 px, 321,565 bytes
-- **SHA-256:** `9276dce80def4ed456f84d897ab7ae5d8e8f14f161ec0f7bbea01c61477d9a3e`
+- **Image:** `entry.png` — 1024×1024 px, 321,751 bytes
+- **SHA-256:** `c8c24a301519c931a20b33539e656c5ecb9c8e119c8fa54774a1491bb8bd5815`
 - **Program:** `main.ts` (Node 22, standard library only) copies `entry.png`
   to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
   Run locally with `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
